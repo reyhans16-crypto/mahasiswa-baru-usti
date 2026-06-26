@@ -1,0 +1,6 @@
+{
+  "name": "MAHASISWA BARU USTI",
+  "description": "A simple data entry web application for SQA testing of new student admissions at USTI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
